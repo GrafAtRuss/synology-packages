@@ -2,14 +2,14 @@
   "packages": [
     {
       "package": "MSSQLBackup",
-      "version": "1.24.13-0001",
+      "version": "1.24.14-0001",
       "dname": "Synology Microsoft SQL Backup & Restore",
       "desc": "Резервное копирование баз Microsoft SQL Server на NAS. Автор: Ермаков Алексей Сергеевич (ИП Ермаков А.С.)",
-      "changelog": "Справка по кнопке ? и лицензия Applicenses: серийный номер DSM, без ключа одно задание, проверка раз в час.",
-      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/v1.24.13/spk/MSSQLBackup-1.24.13.spk",
-      "md5": "e50c64dee7bd7cb020b4d90f19a89ff9",
-      "sha256": "e4854aa2c8a7572c01ee9b8e1d57d1c53cc554bafabb46ff98a85a54b30552ec",
-      "size": 15165440,
+      "changelog": "Активация секретным кодом без сайта. Код подходит только к серийному номеру этого NAS.",
+      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/v1.24.14/spk/MSSQLBackup-1.24.14.spk",
+      "md5": "7ebbd665faec204ebaf77c1a9d391bb3",
+      "sha256": "a538f66933456ca941aa4930ffd7d8512f65647acbb072f597a5a7e3aa0d758c",
+      "size": 15170560,
       "maintainer": "Ермаков Алексей Сергеевич",
       "maintainer_url": "https://ип-ермаков.рф",
       "distributor": "ИП Ермаков А.С.",
@@ -21,12 +21,12 @@
       "qupgrade": true,
       "snapshot": [],
       "thumbnail": [
-        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.13/icons/MSSQLBackup_72.png",
-        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.13/icons/MSSQLBackup_256.png"
+        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.14/icons/MSSQLBackup_72.png",
+        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.14/icons/MSSQLBackup_256.png"
       ],
       "thumbnail_retina": [
-        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.13/icons/MSSQLBackup_256.png",
-        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.13/icons/MSSQLBackup_256.png"
+        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.14/icons/MSSQLBackup_256.png",
+        "https://cdn.jsdelivr.net/gh/GrafAtRuss/synology-packages@v1.24.14/icons/MSSQLBackup_256.png"
       ]
     }
   ]
