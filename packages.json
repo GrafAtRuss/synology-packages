@@ -2,13 +2,13 @@
   "packages": [
     {
       "package": "MSSQLBackup",
-      "version": "1.24.16-0001",
+      "version": "1.24.17-0001",
       "dname": "Synology Microsoft SQL Backup & Restore",
       "desc": "Резервное копирование и восстановление баз Microsoft SQL Server на NAS по расписанию. DSM 7.2 и новее, все архитектуры, включая DS425+ (geminilake) и DS418play (rtd1296). Автор: Ермаков Алексей Сергеевич (ИП Ермаков А.С.)",
-      "changelog": "Релиз v1.24.16",
-      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/spk/MSSQLBackup-1.24.16.spk",
-      "md5": "37022fe1777a50842f8069a5eccad563",
-      "size": 15178240,
+      "changelog": "Релиз v1.24.17",
+      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/spk/MSSQLBackup-1.24.17.spk",
+      "md5": "2ea70c9891fec710ac0764260ab9b5ba",
+      "size": 15190016,
       "maintainer": "Ермаков Алексей Сергеевич",
       "maintainer_url": "https://ип-ермаков.рф",
       "distributor": "ИП Ермаков А.С.",
