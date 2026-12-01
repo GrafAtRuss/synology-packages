@@ -3,6 +3,10 @@
     {
       "repo": "GrafAtRuss/synology-mssql-backup",
       "title": "MSSQL Backup"
+    },
+    {
+      "repo": "GrafAtRuss/synology-onec-backup",
+      "title": "1C Enterprise Backup"
     }
   ]
 }
