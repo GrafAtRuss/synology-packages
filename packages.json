@@ -57,6 +57,35 @@
         "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/OneCBackup_256.png",
         "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/OneCBackup_256.png"
       ]
+    },
+    {
+      "package": "VmwareBackup",
+      "version": "1.0.0-0001",
+      "dname": "Synology VMware Backup & Restore",
+      "desc": "Резервное копирование и восстановление виртуальных машин VMware vCenter и ESXi 6.0 и новее на NAS по расписанию. DSM 7.2 и новее, все архитектуры, включая DS425+ (geminilake) и DS418play (rtd1296). Автор: Ермаков Алексей Сергеевич (ИП Ермаков А.С.)",
+      "changelog": "Релиз v1.0.0",
+      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/spk/VmwareBackup-1.0.0.spk",
+      "md5": "f3c10630b0a82a272fd53ca741f81494",
+      "size": 35153920,
+      "maintainer": "Ермаков Алексей Сергеевич",
+      "maintainer_url": "https://ип-ермаков.рф",
+      "distributor": "ИП Ермаков А.С.",
+      "distributor_url": "https://ип-ермаков.рф",
+      "startable": "yes",
+      "qinst": false,
+      "qstart": true,
+      "qupgrade": true,
+      "deppkgs": null,
+      "conflictpkgs": null,
+      "snapshot": [],
+      "thumbnail": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_72.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png"
+      ],
+      "thumbnail_retina": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png"
+      ]
     }
   ]
 }
