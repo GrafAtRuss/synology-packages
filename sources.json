@@ -11,6 +11,10 @@
     {
       "repo": "GrafAtRuss/synology-vmware-backup",
       "title": "VMware Backup"
+    },
+    {
+      "repo": "GrafAtRuss/synology-keyvault",
+      "title": "Keys & Passwords"
     }
   ]
 }

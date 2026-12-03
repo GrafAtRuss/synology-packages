@@ -1,6 +1,6 @@
 # Пакеты ИП Ермаков А.С. для Synology
 
-Каталог для Центра пакетов DSM 7. Отсюда ставятся и обновляются все пакеты. Сейчас в каталоге MSSQL Backup, 1C Backup и VMware Backup. Новый пакет добавляется строкой в [sources.json](sources.json).
+Каталог для Центра пакетов DSM 7. Отсюда ставятся и обновляются все пакеты. Сейчас в каталоге MSSQL Backup, 1C Backup, VMware Backup и Keys & Passwords. Новый пакет добавляется строкой в [sources.json](sources.json).
 
 ## Добавить источник
 

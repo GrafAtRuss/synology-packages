@@ -86,6 +86,35 @@
         "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png",
         "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png"
       ]
+    },
+    {
+      "package": "KeyVault",
+      "version": "1.0.0-0001",
+      "dname": "Synology Keys & Passwords",
+      "desc": "Хранение и просмотр лицензионных ключей и паролей в зашифрованном файле на NAS. Записи собираются в группы. DSM 7.2 и новее, все архитектуры, включая DS425+ (geminilake) и DS418play (rtd1296). Автор: Ермаков Алексей Сергеевич (ИП Ермаков А.С.)",
+      "changelog": "Релиз v1.0.0",
+      "link": "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/spk/KeyVault-1.0.0.spk",
+      "md5": "167bb3bda953651dbed157003d8bc30c",
+      "size": 71680,
+      "maintainer": "Ермаков Алексей Сергеевич",
+      "maintainer_url": "https://ип-ермаков.рф",
+      "distributor": "ИП Ермаков А.С.",
+      "distributor_url": "https://ип-ермаков.рф",
+      "startable": "yes",
+      "qinst": false,
+      "qstart": true,
+      "qupgrade": true,
+      "deppkgs": null,
+      "conflictpkgs": null,
+      "snapshot": [],
+      "thumbnail": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/KeyVault_72.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/KeyVault_256.png"
+      ],
+      "thumbnail_retina": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/KeyVault_256.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/KeyVault_256.png"
+      ]
     }
   ]
 }
