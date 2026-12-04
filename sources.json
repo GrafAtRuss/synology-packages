@@ -24,7 +24,7 @@
     {
       "repo": "GrafAtRuss/synology-vmware-backup",
       "title": "VMware Backup",
-      "changelog": "В справке открываются соглашение и политика."
+      "changelog": "Диски от 8 ГБ помещаются в архив OVA."
     },
     {
       "repo": "GrafAtRuss/synology-keyvault",

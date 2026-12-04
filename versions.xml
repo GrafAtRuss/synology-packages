@@ -7,7 +7,7 @@
   Пользовательское соглашение и политика конфиденциальности — общие, один раз на весь каталог.
 -->
 <catalog>
-  <updated>2026-12-04T10:45:00Z</updated>
+  <updated>2026-12-04T11:40:00Z</updated>
   <agreements>
     <agreement id="terms">
       <name>Пользовательское соглашение</name>
@@ -37,11 +37,11 @@
     </application>
     <application id="vmware">
       <name>Synology VMware Backup &amp; Restore</name>
-      <version>1.0.8</version>
+      <version>1.0.9</version>
       <description>Копирование виртуальных машин VMware vCenter и ESXi 6.0 и новее в полный архив .ova.gz и восстановление. DSM 7.2 и новее, только 64 бит: x86_64 и aarch64 (geminilake, apollolake, r1000, v1000, denverton, rtd1296, rtd1619b, armada37xx и другие). Модели от проверенных DS425+ и DS418play до Plus, XS, SA, j и Virtual DSM. От 1 ГБ памяти и место под диски машины.</description>
       <icon>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png</icon>
-      <download>https://github.com/GrafAtRuss/synology-vmware-backup/releases/download/v1.0.8/VmwareBackup-1.0.8.spk</download>
-      <file>VmwareBackup-1.0.8.spk</file>
+      <download>https://github.com/GrafAtRuss/synology-vmware-backup/releases/download/v1.0.9/VmwareBackup-1.0.9.spk</download>
+      <file>VmwareBackup-1.0.9.spk</file>
     </application>
     <application id="keyvault">
       <name>Synology Keys &amp; Passwords</name>
