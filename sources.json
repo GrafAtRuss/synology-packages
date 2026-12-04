@@ -2,19 +2,40 @@
   "sources": [
     {
       "repo": "GrafAtRuss/synology-mssql-backup",
-      "title": "MSSQL Backup"
+      "title": "MSSQL Backup",
+      "changelog": "В справке открываются соглашение и политика. Добавлены снимки окна.",
+      "snapshot": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-1.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-2.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-3.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-4.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-5.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-6.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-7.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-8.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/mssql-9.png"
+      ]
     },
     {
       "repo": "GrafAtRuss/synology-onec-backup",
-      "title": "1C Enterprise Backup"
+      "title": "1C Enterprise Backup",
+      "changelog": "В справке открываются соглашение и политика."
     },
     {
       "repo": "GrafAtRuss/synology-vmware-backup",
-      "title": "VMware Backup"
+      "title": "VMware Backup",
+      "changelog": "В справке открываются соглашение и политика."
     },
     {
       "repo": "GrafAtRuss/synology-keyvault",
-      "title": "Keys & Passwords"
+      "title": "Keys & Passwords",
+      "changelog": "В справке открываются соглашение и политика. Добавлены снимки окна.",
+      "snapshot": [
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/keyvault-1.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/keyvault-2.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/keyvault-3.png",
+        "https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/screenshots/keyvault-4.png"
+      ]
     }
   ]
 }

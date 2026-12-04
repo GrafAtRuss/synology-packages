@@ -85,7 +85,7 @@ def main():
             "version": info.get("version") or tag.lstrip("v"),
             "dname": info.get("displayname") or pkg,
             "desc": info.get("description") or src.get("title") or pkg,
-            "changelog": "Релиз %s" % tag,
+            "changelog": src.get("changelog") or ("Релиз %s" % tag),
             "link": link,
             "md5": digest,
             "size": len(blob),
@@ -99,7 +99,7 @@ def main():
             "qupgrade": True,
             "deppkgs": None,
             "conflictpkgs": None,
-            "snapshot": [],
+            "snapshot": src.get("snapshot") or [],
             "thumbnail": ["%s/%s_72.png" % (base, pkg), "%s/%s_256.png" % (base, pkg)],
             "thumbnail_retina": ["%s/%s_256.png" % (base, pkg), "%s/%s_256.png" % (base, pkg)],
         })
