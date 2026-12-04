@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Каталог пакетов ИП Ермаков для Synology DSM.
+  https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/versions.xml
+  Формат тот же, что у каталогов «Кафедра» и «Ясли»: его читает модуль Joomla mod_appcatalog.
+  У каждого пакета: id, название, версия, краткое описание, иконка, прямая ссылка.
+  Пользовательское соглашение и политика конфиденциальности — общие, один раз на весь каталог.
+-->
+<catalog>
+  <updated>2026-12-04T08:30:00Z</updated>
+  <agreements>
+    <agreement id="terms">
+      <name>Пользовательское соглашение</name>
+      <url>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/docs/eula.html</url>
+    </agreement>
+    <agreement id="privacy">
+      <name>Политика конфиденциальности</name>
+      <url>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/docs/privacy.html</url>
+    </agreement>
+  </agreements>
+  <applications>
+    <application id="mssql">
+      <name>Synology Microsoft SQL Backup &amp; Restore</name>
+      <version>1.24.30</version>
+      <description>Копирование баз Microsoft SQL Server на NAS и восстановление из .bak.gz. DSM 7.2 и новее, только 64 бит: x86_64 (geminilake, apollolake, r1000, v1000, denverton, broadwell и другие) и aarch64 (rtd1296, rtd1619b, armada37xx). Модели от проверенных DS425+ и DS418play до Plus, XS, SA, j и Virtual DSM. От 1 ГБ памяти, Python 3, сеть до SQL Server и SMB.</description>
+      <icon>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/MSSQLBackup_256.png</icon>
+      <download>https://github.com/GrafAtRuss/synology-mssql-backup/releases/download/v1.24.30/MSSQLBackup-1.24.30.spk</download>
+      <file>MSSQLBackup-1.24.30.spk</file>
+    </application>
+    <application id="onec">
+      <name>Synology 1C Enterprise Backup &amp; Restore</name>
+      <version>1.3.48</version>
+      <description>Копирование баз и конфигураций 1С:Предприятие 8.3 в .dt.gz и .cf.gz, восстановление на другой сервер. DSM 7.2 и новее, 64 бит: x86_64 и aarch64 (geminilake, apollolake, r1000, v1000, denverton, rtd1296, rtd1619b, armada37xx и другие). Модели от DS425+ и DS418play до Plus, XS, SA, j и Virtual DSM. На ARM нужна платформа 1С для ARM. От 2 ГБ памяти, лучше 4 ГБ.</description>
+      <icon>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/OneCBackup_256.png</icon>
+      <download>https://github.com/GrafAtRuss/synology-onec-backup/releases/download/v1.3.48/OneCBackup-1.3.48.spk</download>
+      <file>OneCBackup-1.3.48.spk</file>
+    </application>
+    <application id="vmware">
+      <name>Synology VMware Backup &amp; Restore</name>
+      <version>1.0.6</version>
+      <description>Копирование виртуальных машин VMware vCenter и ESXi 6.0 и новее в полный архив .ova.gz и восстановление. DSM 7.2 и новее, только 64 бит: x86_64 и aarch64 (geminilake, apollolake, r1000, v1000, denverton, rtd1296, rtd1619b, armada37xx и другие). Модели от проверенных DS425+ и DS418play до Plus, XS, SA, j и Virtual DSM. От 1 ГБ памяти и место под диски машины.</description>
+      <icon>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/VmwareBackup_256.png</icon>
+      <download>https://github.com/GrafAtRuss/synology-vmware-backup/releases/download/v1.0.6/VmwareBackup-1.0.6.spk</download>
+      <file>VmwareBackup-1.0.6.spk</file>
+    </application>
+    <application id="keyvault">
+      <name>Synology Keys &amp; Passwords</name>
+      <version>1.0.4</version>
+      <description>Зашифрованное хранилище лицензионных ключей и паролей на NAS, группы и генерация паролей. DSM 7.2 и новее, только 64 бит: x86_64 и aarch64 (geminilake, apollolake, r1000, v1000, denverton, rtd1296, rtd1619b, armada37xx и другие). Модели от проверенных DS425+ и DS418play до Plus, XS, SA, j и Virtual DSM. От 512 МБ памяти. Без ключа — 3 записи и 2 группы.</description>
+      <icon>https://raw.githubusercontent.com/GrafAtRuss/synology-packages/main/icons/KeyVault_256.png</icon>
+      <download>https://github.com/GrafAtRuss/synology-keyvault/releases/download/v1.0.4/KeyVault-1.0.4.spk</download>
+      <file>KeyVault-1.0.4.spk</file>
+    </application>
+  </applications>
+</catalog>
